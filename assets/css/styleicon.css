@@ -1,0 +1,20 @@
+    /* Definir el sistema de iconos */
+.icono {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    vertical-align: middle;
+}
+
+/* Tamaños estándar (como FontAwesome) */
+.icono-sm { width: 12px; height: 12px; }
+.icono-lg { width: 20px; height: 20px; }
+.icono-xl { width: 24px; height: 24px; }
+
+/* Iconos específicos */
+.icono-google { background-image: url('https://cdn1.iconfinder.com/data/icons/google-s-logo/150/Google_Icons-09-512.png'); }
+.icono-hyperos { background-image: url('https://logos-world.net/wp-content/uploads/2024/01/HyperOS-logo.png'); }
+.icono-descarga { background-image: url('iconos/descarga.png'); }

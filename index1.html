@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="res/assets/images/logoxiaomiunlock.webp" type="image/x-icon">
+    <link rel="stylesheet" href="res/css/style.css" class="versionized">
+    <link rel="stylesheet" href="res/css/animations.css" class="versionized">
+    <script src="res/js/jquery.min.js"></script>
+    <script src="res/js/main.js?version=1.0.0.2"></script>
+    <script src="https://cdn.plyr.io/3.7.8/plyr.js"></script>
+    <link rel="stylesheet" href="https://cdn.plyr.io/3.7.8/plyr.css" />
+    <script type="module" src="res/js/simpleParallax.min.js"></script>
+    <link rel="stylesheet" href="res/css/tinyslider.css">
+    <link rel="stylesheet" href="res/css/sweetAlert.css">
+    <script src="res/js/tinyslider.js"></script>
+    <script src="res/js/sweetAlert.js"></script>
+    <title>Mi Xiaomi Unlock</title>
+</head>
+<body>
+    <div class="floatingButtons">
+        <button class="f-btn" id="btWhatsapp"><img src="res/assets/images/whatsapp.svg" alt="wsp"></button>
+        <button class="f-btn" id="btTelegram"><img src="res/assets/images/telegram.svg" alt="tlg"></button>
+    </div>
+    <main class="main-container">
+        <div class="navbar">
+            <img src="res/assets/images/logoxiaomiunlock.webp" alt="Logo Mixiaomi unlock">
+            <h1>XIAOMI UNLOCK</h1>
+        </div>
+        <!--DINAMIC SECTION-->
+        <section class="section ini-section" id="iniCards"></section>
+        <!--DINAMIC SECTION/-->
+        <section class="section samsungarea" id="samsung">
+            <img src="res/assets/images/principalbg/samsungbanner.jpg" class="parallax-img" alt="Imagen con parallax" style="max-width: 100%;">
+        </section>
+        <section class="section samsung-area-cards">
+            <div class="telTars" id="samsungCards">
+                <div class="mob-tarj" onclick="gotoseries('S')">
+                    <img src="res/assets/images/mcards/samsung/SERIES_S_DEL_S21_AL_S25_FRP_GOOGLE_DESPUES/pantalla azul s25 WEBP/Tarjetas Samsung S25 Ultra.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj"  onclick="gotoseries('S')">
+                    <img src="res/assets/images/mcards/samsung/SERIES_S_TAPA_TRASERA_PORTADA_INICIAL/Tarjeta Web 2025 - SamsungS_Portada.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj" onclick="gotoseries('A7')">
+                    <img src="res/assets/images/mcards/samsung/SERIES_A1_A2_A3_A4_A5_A7_TAPA_TRASERA/Tarjeta Web 2025 - SamsungA7_Portada.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj" onclick="gotoseries('A3')">
+                    <img src="res/assets/images/mcards/samsung/SERIES_A1_A2_A3_A4_A5_A7_TAPA_TRASERA/Tarjeta Web 2025 - SamsungA3_Portada.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj" onclick="gotoseries('A1')">
+                    <img src="res/assets/images/mcards/samsung/SERIES_A1_A2_A3_A4_A5_A7_TAPA_TRASERA/Tarjeta Web 2025 - SamsungA1_Portada.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj" onclick="gotoitem('samsung','S22','S22 ULTRA')">
+                    <img src="res/assets/images/mcards/samsung/SERIES_S_DEL_S21_AL_S25_FRP_GOOGLE_DESPUES/pantalla azul s22 WEBP/Tarjetas Samsung S22 ULTRA.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+            </div>
+            <button class="view-more-button" onclick="gotosource('samsung/')">Ver más</button>
+            <div class="sub-video-cont">
+                <div class="video-sources especial-video"></div>
+                <div class="video-sources especial-video"></div>
+            </div>
+        </section>
+        <!--AREA XIAOMI-->
+        <section class="section samsungarea" id="xiaomi">
+            <h2 class="midtitle">XIAOMI</h2>
+            <img src="res/assets/images/principalbg/xiaomibanner.jpg" class="parallax-img" alt="Imagen con parallax" style="width: 100%;">
+        </section>
+        <section class="section samsung-area-cards">
+            <div class="telTars" id="xiaomiCards">
+                <div class="mob-tarj" onclick="gotoitem('xiaomi','pocox5','Colombia')">
+                    <img src="res/assets/images/mcards/xiaomi/XIAOMI_MI_ACCOUNT_AMERICA_LATINA_Y_OTROS_PRINCIPALES/Tarjeta Web 2025 - Xiaomi_Modelo POCOX5 - ColombiaFinalV2.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj" onclick="gotoitem('xiaomi','pocox5','Mexico')">
+                    <img src="res/assets/images/mcards/xiaomi/XIAOMI_MI_ACCOUNT_AMERICA_LATINA_Y_OTROS_PRINCIPALES/Tarjeta Web 2025 - Xiaomi_Modelo POCOX5 - MexicoFinalV2.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj" onclick="gotoitem('xiaomi','pocox5','Peru')">
+                    <img src="res/assets/images/mcards/xiaomi/XIAOMI_MI_ACCOUNT_AMERICA_LATINA_Y_OTROS_PRINCIPALES/Tarjeta Web 2025 - Xiaomi_Modelo POCOX5 - PeruFinalV2.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj" onclick="gotoitem('xiaomi','pocox5','Espana')">
+                    <img src="res/assets/images/mcards/xiaomi/XIAOMI_MI_ACCOUNT_AMERICA_LATINA_Y_OTROS_PRINCIPALES/Tarjeta Web 2025 - Xiaomi_Modelo POCOX5 - EspañaFinalV2.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj" onclick="gotoitem('xiaomi','pocox5','France')">
+                    <img src="res/assets/images/mcards/xiaomi/XIAOMI_MI_ACCOUNT_AMERICA_LATINA_Y_OTROS_PRINCIPALES/Tarjeta Web 2025 - Xiaomi_Modelo POCOX5 - FranceFinalV2.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj" onclick="gotoitem('xiaomi','pocox5','Mundial')">
+                    <img src="res/assets/images/mcards/xiaomi/XIAOMI_MI_ACCOUNT_AMERICA_LATINA_Y_OTROS_PRINCIPALES/Tarjeta Web 2025 - Xiaomi_Modelo POCOX5 - MundialFinalV2.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+            </div>
+            <button class="view-more-button" onclick="gotosource('xiaomi/')">Ver más</button>
+            <div class="sub-video-cont">
+                <div class="video-sources especial-video"></div>
+                <div class="video-sources especial-video"></div>
+            </div>
+        </section>
+        <!--AREA HONOR-->
+        <section class="section samsung-area-cards" id="honor">
+            <img src="res/assets/images/principalbg/honorbanner.jpg" class="parallax-img" alt="Imagen con parallax" style="max-width: 100%;">
+        </section>
+        <section class="section samsung-area-cards">
+            <div class="telTars" id="honorCards">
+                <div class="mob-tarj">
+                    <img src="res/assets/images/mcards/samsung/Tarjetas Samsung S25.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj">
+                    <img src="res/assets/images/mcards/samsung/Tarjetas Samsung S24 Ultra.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj">
+                    <img src="res/assets/images/mcards/samsung/Tarjetas Samsung S21.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj">
+                    <img src="res/assets/images/mcards/samsung/Tarjetas Samsung A52.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj">
+                    <img src="res/assets/images/mcards/samsung/Tarjetas Samsung S25.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj">
+                    <img src="res/assets/images/mcards/samsung/Tarjetas Samsung S24 Ultra.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+            </div>
+            <button class="view-more-button">Ver más</button>
+            <div class="sub-video-cont">
+                <div class="video-sources especial-video"></div>
+                <div class="video-sources especial-video"></div>
+            </div>
+        </section>
+        <!--AREA HYPEROS-->
+        <section class="section samsung-area-cards" id="hyperos">
+            <img src="res/assets/images/principalbg/hyperosbanner.webp" class="parallax-img" alt="Imagen con parallax" style="max-width: 65%;">
+        </section>
+        <section class="section samsung-area-cards">
+            <div class="telTars" id="hyperosCards">
+                <div class="mob-tarj">
+                    <img src="res/assets/images/mcards/samsung/Tarjetas Samsung S25.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj">
+                    <img src="res/assets/images/mcards/samsung/Tarjetas Samsung S24 Ultra.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj">
+                    <img src="res/assets/images/mcards/samsung/Tarjetas Samsung S21.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj">
+                    <img src="res/assets/images/mcards/samsung/Tarjetas Samsung A52.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj">
+                    <img src="res/assets/images/mcards/samsung/Tarjetas Samsung S25.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj">
+                    <img src="res/assets/images/mcards/samsung/Tarjetas Samsung S24 Ultra.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+            </div>
+            <button class="view-more-button">Ver más</button>
+            <div class="sub-video-cont">
+                <div class="video-sources especial-video"></div>
+                <div class="video-sources especial-video"></div>
+            </div>
+        </section>
+        <!--AREA ICLOUD-->
+        <section class="section samsung-area-cards" id="icloud">
+            <img src="res/assets/images/principalbg/icloudbanner.jpg" class="parallax-img" alt="Imagen con parallax" style="max-width: 65%;">
+        </section>
+        <section class="section samsung-area-cards">
+            <div class="telTars" id="icloudCards">
+                <div class="mob-tarj">
+                    <img src="res/assets/images/mcards/samsung/Tarjetas Samsung S25.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj">
+                    <img src="res/assets/images/mcards/samsung/Tarjetas Samsung S24 Ultra.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj">
+                    <img src="res/assets/images/mcards/samsung/Tarjetas Samsung S21.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj">
+                    <img src="res/assets/images/mcards/samsung/Tarjetas Samsung A52.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj">
+                    <img src="res/assets/images/mcards/samsung/Tarjetas Samsung S25.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj">
+                    <img src="res/assets/images/mcards/samsung/Tarjetas Samsung S24 Ultra.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+            </div>
+            <button class="view-more-button">Ver más</button>
+            <div class="sub-video-cont">
+                <div class="video-sources especial-video"></div>
+                <div class="video-sources especial-video"></div>
+            </div>
+        </section>
+        <section class="section telegram-channel">
+            <div class="hcontainer">
+                <div class="telegramimage">
+                    <img src="res/assets/images/telegramimage.png" alt="Telegram logo">
+                </div>
+                <div class="text-social">
+                    <h3>Únete a nuestro canal de Telegram</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto nobis reprehenderit praesentium quos saepe. Error qui, dolorem quasi aperiam consectetur dolor, laudantium consequuntur, mollitia veniam asperiores doloribus labore aut hic.</p>
+                </div>
+            </div>
+            <button class="join-social">Unirme al canal</button>
+        </section>
+        <section class="section">Testimonios TELEGRAM</section>
+        <section class="section whatsapp-channel">
+            <div class="hcontainer">
+                <div class="telegramimage">
+                    <img src="res/assets/images/whatsappimage.png" alt="Telegram logo">
+                </div>
+                <div class="text-social">
+                    <h3>Contactanos por Whatsapp</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto nobis reprehenderit praesentium quos saepe. Error qui, dolorem quasi aperiam consectetur dolor, laudantium consequuntur, mollitia veniam asperiores doloribus labore aut hic.</p>
+                </div>
+            </div>
+            <button class="join-social">Enviar mensaje</button>
+        </section>
+        <!--AREA UNLOCKTOOL-->
+        <section class="section">Sección Unlock Tool</section>
+        <section class="section samsungarea" id="unlocktool">
+            <img src="res/assets/images/principalbg/unlocktoolbanner.png" class="parallax-img" alt="Imagen con parallax" style="max-width: 65%;">
+        </section>
+        <section class="section samsung-area-cards">
+            <div class="telTars" id="unlocktoolCards">
+                <div class="mob-tarj">
+                    <img src="res/assets/images/mcards/samsung/Tarjetas Samsung S25.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj">
+                    <img src="res/assets/images/mcards/samsung/Tarjetas Samsung S24 Ultra.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj">
+                    <img src="res/assets/images/mcards/samsung/Tarjetas Samsung S21.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj">
+                    <img src="res/assets/images/mcards/samsung/Tarjetas Samsung A52.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj">
+                    <img src="res/assets/images/mcards/samsung/Tarjetas Samsung S25.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+                <div class="mob-tarj">
+                    <img src="res/assets/images/mcards/samsung/Tarjetas Samsung S24 Ultra.webp" alt="Samsung Card" class="image-tarj">
+                </div>
+            </div>
+            <button class="view-more-button">Ver más</button>
+            <div class="sub-video-cont">
+                <div class="video-sources especial-video"></div>
+                <div class="video-sources especial-video"></div>
+            </div>
+        </section>
+        <!--section class="section">Sección 6</section>
+        <section class="section">Sección 7</section>
+        <section class="section">Sección 8</section-->
+    </main>
+    <script>
+        const player = new Plyr('#player');
+    </script>
+</body>
+</html>

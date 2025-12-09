@@ -1,0 +1,51 @@
+.brand-link {
+    border-bottom: none !important;
+}
+
+.brand-link .brand-text {
+    font-size: 1.5rem;
+}
+
+.main-sidebar {
+    background-color: #343a40 !important;
+}
+
+.nav-sidebar .nav-item > .nav-link {
+    border-radius: 0.25rem;
+    margin: 0.2rem 0.5rem;
+}
+
+.content-wrapper {
+    background-color: #f8f9fa;
+}
+
+.login-page {
+    background: linear-gradient(135deg, #6a3de7 0%, #4c00ff 100%);
+}
+
+.login-logo a {
+    color: #fff !important;
+    font-size: 2.5rem;
+}
+
+.login-card-body {
+    border-radius: 1rem;
+}
+
+.btn-primary {
+    background-color: #6a3de7;
+    border-color: #4c00ff;
+}
+
+.btn-primary:hover {
+    background-color: #4c00ff;
+    border-color: #0044ff;
+}
+
+.text-primary {
+    color: #6a3de7 !important;
+}
+
+.bg-primary {
+    background-color: #6a3de7 !important;
+}
